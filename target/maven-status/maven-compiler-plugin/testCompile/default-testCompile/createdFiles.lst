@@ -1,0 +1,3 @@
+com\example\atm\conversation\ConversationServicePropertyTest.class
+com\example\atm\service\ATMServicePropertyTest.class
+com\example\atm\controller\ATMControllerTest.class
